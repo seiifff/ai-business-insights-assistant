@@ -44,3 +44,9 @@ This creates `fact_sales.csv`, `dim_date.csv`, and optional `dim_product.csv` / 
 
 ---
 **Stack**: Python, Pandas, scikit-learn, Prophet, Plotly, Streamlit, LangChain/OpenAI.
+
+
+[![Made with Streamlit](https://img.shields.io/badge/Made%20with-Streamlit-red?logo=streamlit)](https://streamlit.io/)
+[![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
+[![Prophet](https://img.shields.io/badge/Forecasting-Prophet-brightgreen)](https://facebook.github.io/prophet/)
+
